@@ -1,0 +1,5 @@
+Before final deployment:
+1. Remove open testing RLS policies
+2. Replace with admin-only policies
+3. Restrict draw execution to admin
+4. Restrict winner verification to admin
